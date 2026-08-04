@@ -1,2 +1,13 @@
 # Local tooling — not part of the website
 .claude/
+.impeccable/
+skills-lock.json
+
+# Node / Vite
+node_modules/
+dist/
+*.local
+legacy-index.html.bak
+
+# Full-size PNG originals, kept locally after the WebP conversion
+.image-originals/
